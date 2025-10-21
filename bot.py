@@ -192,8 +192,7 @@ def get_welcome_text():
 🎭 *MAFIA NIGHT* - самое громкое мероприятие сезона!
 
 ⚡ *Успей купить билет ДО ПОВЫШЕНИЯ ЦЕН!*
-⏰ Цены растут через: 2 дня!
-🎫 Осталось билетов: 12
+⏰ Цены растут с 1 ноября!
 
 *Выбери действие ниже:* 👇
     """
@@ -420,7 +419,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
         "📨 *ЧЕК ОТПРАВЛЕН НА ПРОВЕРКУ!*\n\n"
         "✅ Ваш чек получен и отправлен на проверку администратору.\n"
-        "⏳ *Время проверки:* до 15 минут\n"
+        "⏳ *Время проверки:* до 1 дня\n"
         "🔔 Вы получите уведомление, когда чек будет проверен.\n\n"
         "*Статус:* ⏳ Ожидает проверки",
         parse_mode="Markdown"
@@ -494,12 +493,10 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "🎪 *Выберите тип билета:*\n\n"
             "👥 *ПАРНЫЙ БИЛЕТ - 1700₽*\n"
             "• Вход для двоих\n"
-            "• 2 бесплатных коктейля\n"
-            "• Общая фотография\n\n"
+            "• Включены напитки и еда\n\n"
             "👤 *СОЛО БИЛЕТ - 1000₽*\n"
             "• Вход для одного\n"
-            "• 1 бесплатный коктейль\n"
-            "• Знакомства с участниками",
+            "• Включены напитки и еда\n",
             reply_markup=InlineKeyboardMarkup(keyboard),
             parse_mode="Markdown"
         )
@@ -516,8 +513,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "💵 *Стоимость: 1700₽*\n"
             "🎟️ *Включено:*\n"
             "• Вход для 2 человек\n"
-            "• 2 авторских коктейля\n"
-            "• Общая фотография с организаторами\n\n"
+            "• Включены напитки и еда\n\n"
             "Нажмите кнопку ниже для оплаты 👇",
             reply_markup=InlineKeyboardMarkup(keyboard),
             parse_mode="Markdown"
@@ -535,8 +531,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "💵 *Стоимость: 1000₽*\n"
             "🎟️ *Включено:*\n"
             "• Вход для 1 человека\n"
-            "• 1 авторский коктейль\n"
-            "• Знакомства с участниками\n\n"
+            "• Включены напитки и еда\n\n"
             "Нажмите кнопку ниже для оплаты 👇",
             reply_markup=InlineKeyboardMarkup(keyboard),
             parse_mode="Markdown"
@@ -552,8 +547,8 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "💳 *ОПЛАТА ПАРНОГО БИЛЕТА*\n\n"
             "💰 *Сумма: 1700₽*\n\n"
             "📱 *Для оплаты переведите на карту:*\n"
-            "`2200 1234 5678 9012`\n"
-            "🏦 *Тинькофф Банк*\n\n"
+            "`2204 3209 9758 8365`\n"
+            "🏦 *Ozon Банк*\n\n"
             "📸 *После оплаты:*\n"
             "1. Нажмите кнопку 'Я ОПЛАТИЛ(А)'\n"
             "2. Отправьте скриншот чека\n"
@@ -573,8 +568,8 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "💳 *ОПЛАТА СОЛО БИЛЕТА*\n\n"
             "💰 *Сумма: 1000₽*\n\n"
             "📱 *Для оплаты переведите на карту:*\n"
-            "`2200 1234 5678 9012`\n"
-            "🏦 *Тинькофф Банк*\n\n"
+            "`2204 3209 9758 8365`\n"
+            "🏦 *Ozon Банк*\n\n"
             "📸 *После оплаты:*\n"
             "1. Нажмите кнопку 'Я ОПЛАТИЛ(А)'\n"
             "2. Отправьте скриншот чека\n"
@@ -616,7 +611,6 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
 ⏰ *Начало:* 23:30
 
 📍 *Место:* Secret Location
-(адрес будет отправлен за 24 часа)
 
 ⚠️ *Важно:*
 • Строго 18+
